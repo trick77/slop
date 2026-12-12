@@ -136,6 +136,8 @@ services:
       traefik.http.routers.loom.entrypoints: websecure
       traefik.http.routers.loom.tls: "true"
       traefik.http.services.loom.loadbalancer.server.port: "8080"
+      com.centurylinklabs.watchtower.enable: "false"
+      ship.deploy: "true"
 
   tika:
     # -full bundles Tesseract for OCR (pin a concrete version in real deployments)
@@ -268,6 +270,8 @@ services:
       - sandbox
     labels:
       traefik.enable: "false"
+      com.centurylinklabs.watchtower.enable: "false"
+      ship.deploy: "true"
 
   tunewire:
     # Apple Music for loom (docs/tunewire.md): each user's own playlists and
@@ -307,6 +311,8 @@ services:
       - loom
     labels:
       traefik.enable: "false"
+      com.centurylinklabs.watchtower.enable: "false"
+      ship.deploy: "true"
 
   strava:
     # Strava for loom (docs/strava.md): each user's own activities over MCP.
@@ -351,6 +357,8 @@ services:
       - loom
     labels:
       traefik.enable: "false"
+      com.centurylinklabs.watchtower.enable: "false"
+      ship.deploy: "true"
 
   search:
     # loom's web search over MCP (docs/search.md): Tavily answers. Holds the
@@ -383,6 +391,8 @@ services:
       - loom
     labels:
       traefik.enable: "false"
+      com.centurylinklabs.watchtower.enable: "false"
+      ship.deploy: "true"
 
   weather:
     # loom's weather over MCP (docs/weather.md): Open-Meteo answers, no key.
@@ -416,6 +426,8 @@ services:
       - loom
     labels:
       traefik.enable: "false"
+      com.centurylinklabs.watchtower.enable: "false"
+      ship.deploy: "true"
 
   shop:
     # loom's product search over MCP (docs/shop.md): Galaxus's MCP server
@@ -447,6 +459,8 @@ services:
       - loom
     labels:
       traefik.enable: "false"
+      com.centurylinklabs.watchtower.enable: "false"
+      ship.deploy: "true"
 
   docgen:
     # loom's document tools over MCP (docs/docgen.md): text, PDF, XLSX, DOCX,
@@ -482,6 +496,8 @@ services:
       - loom
     labels:
       traefik.enable: "false"
+      com.centurylinklabs.watchtower.enable: "false"
+      ship.deploy: "true"
 
   imagegen:
     # loom's image tool over MCP (docs/imagegen.md): fal renders. Holds the fal
@@ -523,6 +539,8 @@ services:
       - loom
     labels:
       traefik.enable: "false"
+      com.centurylinklabs.watchtower.enable: "false"
+      ship.deploy: "true"
 
 networks:
   loom:
